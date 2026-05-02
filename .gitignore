@@ -1,0 +1,23 @@
+# Sensitive files - NEVER commit
+*.key
+*.pem
+*.pfx
+*.p12
+*.csr
+*password*
+*secret*
+*credential*
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Backups
+*.bak
+*.backup
+*.old
